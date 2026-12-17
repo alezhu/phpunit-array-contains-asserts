@@ -3,8 +3,8 @@
 namespace Alezhu\PHPUnitArrayContainsAsserts\Tests\Exception;
 
 use Alezhu\PHPUnitArrayContainsAsserts\Exception\InvalidArgumentTypeException;
+use Alezhu\PHPUnitArrayContainsAsserts\Tests\TestCase;
 use PHPUnit\Framework\InvalidArgumentException;
-use PHPUnit\Framework\TestCase;
 
 class InvalidArgumentTypeExceptionTest extends TestCase
 {

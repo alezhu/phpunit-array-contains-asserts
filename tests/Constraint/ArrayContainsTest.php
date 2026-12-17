@@ -5,7 +5,7 @@ namespace Alezhu\PHPUnitArrayContainsAsserts\Tests\Constraint;
 use Alezhu\PHPUnitArrayContainsAsserts\Constraint\ArrayContains;
 use PHPUnit\Framework\AssertionFailedError;
 use PHPUnit\Framework\ExpectationFailedException;
-use PHPUnit\Framework\TestCase;
+use Alezhu\PHPUnitArrayContainsAsserts\Tests\TestCase;
 use SebastianBergmann\Exporter\Exporter;
 use SplFixedArray;
 

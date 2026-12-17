@@ -9,7 +9,7 @@ use ArrayObject;
 use Countable;
 use LimitIterator;
 use PHPUnit\Framework\AssertionFailedError;
-use PHPUnit\Framework\TestCase;
+use Alezhu\PHPUnitArrayContainsAsserts\Tests\TestCase;
 use SplFixedArray;
 
 class TestArrayContains extends ArrayContainsBase

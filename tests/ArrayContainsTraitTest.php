@@ -5,7 +5,6 @@ namespace Alezhu\PHPUnitArrayContainsAsserts\Tests;
 
 use Alezhu\PHPUnitArrayContainsAsserts\Assert;
 use Alezhu\PHPUnitArrayContainsAsserts\Exception\InvalidArgumentTypeException;
-use PHPUnit\Framework\TestCase;
 
 class ArrayContainsTraitTest extends TestCase
 {

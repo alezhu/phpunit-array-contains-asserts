@@ -4,7 +4,7 @@ namespace Alezhu\PHPUnitArrayContainsAsserts\Tests\Constraint;
 
 use Alezhu\PHPUnitArrayContainsAsserts\Constraint\ArrayContainsOnly;
 use PHPUnit\Framework\ExpectationFailedException;
-use PHPUnit\Framework\TestCase;
+use Alezhu\PHPUnitArrayContainsAsserts\Tests\TestCase;
 use SebastianBergmann\Exporter\Exporter;
 
 class ArrayContainsOnlyTest extends TestCase
