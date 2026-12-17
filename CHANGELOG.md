@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [13.0.1] - 2026-12-17
+
+### Fixed
+- Adapt test suite to deprecated `expectExceptionMessage` method in PHPUnit via custom `TestCase` base class.
+
 ## [13.0.0] - 2026-08-09
 
 ### Added
